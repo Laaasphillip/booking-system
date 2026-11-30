@@ -12,6 +12,7 @@ A REST API for booking appointments at a small business, such as a hair salon. C
   - the service must exist
 - The end time is calculated from the service duration
 - Double-booking protection with a 15-minute buffer after every booking, returning **409 Conflict** when a time overlaps
+- Cancel a booking by its id, returning **204 No Content**, or **404 Not Found** if it does not exist
 
 ## Tech stack
 
@@ -101,6 +102,7 @@ The API runs on `http://localhost:5235`. Example requests are in `src/BookingSys
 | GET | `/api/servicetypes` | List all services |
 | GET | `/api/bookings` | List all bookings |
 | POST | `/api/bookings` | Create a booking |
+| DELETE | `/api/bookings/{id}` | Cancel a booking |
 
 Example request body for creating a booking:
 
