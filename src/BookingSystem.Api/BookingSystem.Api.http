@@ -48,3 +48,15 @@ Content-Type: application/json
 }
 
 ###
+
+### 1. Se vilka bokningar som finns
+GET http://localhost:5235/api/bookings
+
+### 2. Ta bort en bokning (byt 1 mot ett Id som finns)
+DELETE http://localhost:5235/api/bookings/1
+
+### 3. Ta bort samma igen
+DELETE http://localhost:5235/api/bookings/1
+
+### 4. Ett Id som inte är en siffra
+DELETE http://localhost:5235/api/bookings/abc

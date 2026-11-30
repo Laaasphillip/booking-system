@@ -66,5 +66,21 @@ namespace BookingSystem.Api.Controllers
 
             return Ok(booking);
         }
+
+        [HttpDelete("{id}")]
+        public IActionResult CancelBooking(int id)
+        {
+            var booking = _context.Bookings.Find(id);
+
+            if (booking == null)
+            {
+                return NotFound("The booking doesn't exist.");
+            }
+
+            _context.Bookings.Remove(booking);
+            _context.SaveChanges();
+            return NoContent();
+
+        }
     }
 }
