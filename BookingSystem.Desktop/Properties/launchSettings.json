@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BookingSystem.Desktop (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "BookingSystem.Desktop (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

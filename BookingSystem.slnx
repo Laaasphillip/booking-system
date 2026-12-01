@@ -5,4 +5,8 @@
   <Folder Name="/tests/">
     <Project Path="tests/BookingSystem.Tests/BookingSystem.Tests.csproj" />
   </Folder>
+  <Project Path="BookingSystem.Desktop/BookingSystem.Desktop.csproj" Id="40b2ca7a-a095-4d1a-a219-8b4ad5d8d293">
+    <Platform Project="x64" />
+    <Deploy />
+  </Project>
 </Solution>
