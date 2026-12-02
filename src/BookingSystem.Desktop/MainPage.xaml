@@ -8,18 +8,21 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:models="using:BookingSystem.Desktop.Models"
     mc:Ignorable="d">
-    <Grid>
+    <StackPanel>
 
         <TextBlock Text="{x:Bind ViewModel.Title}" FontSize="32" FontWeight="Bold"/>
         <ListView ItemsSource="{x:Bind ViewModel.Bookings}">
             <ListView.ItemTemplate>
                 <DataTemplate x:DataType="models:Booking">
-                    <TextBlock Text="{x:Bind CustomerName}"/>
+                    <StackPanel Orientation="Horizontal" Spacing="16">
+                        <TextBlock Text="{x:Bind CustomerName}"/>
+                        <TextBlock Text="{x:Bind StartTime}"/>
+                        <TextBlock Text="{x:Bind EndTime}"/>
+                    </StackPanel>
                 </DataTemplate>
             </ListView.ItemTemplate>
         </ListView>
 
-    </Grid>
-
+    </StackPanel>
 </Page>
     
