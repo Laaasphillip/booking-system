@@ -6,11 +6,18 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:local="using:BookingSystem.Desktop"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:models="using:BookingSystem.Desktop.Models"
     mc:Ignorable="d">
     <Grid>
 
         <TextBlock Text="{x:Bind ViewModel.Title}" FontSize="32" FontWeight="Bold"/>
-        <TextBlock Text="{x:Bind ViewModel.Bookings}" />
+        <ListView ItemsSource="{x:Bind ViewModel.Bookings}">
+            <ListView.ItemTemplate>
+                <DataTemplate x:DataType="models:Booking">
+                    <TextBlock Text="{x:Bind CustomerName}"/>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
 
     </Grid>
 
