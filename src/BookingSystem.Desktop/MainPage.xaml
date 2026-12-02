@@ -9,7 +9,9 @@
     mc:Ignorable="d">
     <Grid>
 
-        <TextBlock Text="Bokningar" FontSize="32" FontWeight="Bold"/>
+        <TextBlock Text="{x:Bind ViewModel.Title}" FontSize="32" FontWeight="Bold"/>
 
     </Grid>
+
 </Page>
+    

@@ -1,3 +1,4 @@
+using BookingSystem.Desktop.ViewModels;
 using Microsoft.UI.Xaml.Controls;
 
 // To learn more about WinUI, the WinUI project structure,
@@ -9,8 +10,11 @@ namespace BookingSystem.Desktop
     /// The main content page displayed inside the application window.
     /// Add your UI logic, event handlers, and data binding here.
     /// </summary>
+    /// 
+
     public sealed partial class MainPage : Page
     {
+        public MainPageViewModel ViewModel { get; set; } = new MainPageViewModel();
         public MainPage()
         {
             InitializeComponent();
