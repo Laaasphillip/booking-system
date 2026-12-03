@@ -16,8 +16,7 @@
                 <DataTemplate x:DataType="models:Booking">
                     <StackPanel Orientation="Horizontal" Spacing="16">
                         <TextBlock Text="{x:Bind CustomerName}"/>
-                        <TextBlock Text="{x:Bind StartTime}"/>
-                        <TextBlock Text="{x:Bind EndTime}"/>
+                        <TextBlock Text="{x:Bind TimeText}"/>
                     </StackPanel>
                 </DataTemplate>
             </ListView.ItemTemplate>

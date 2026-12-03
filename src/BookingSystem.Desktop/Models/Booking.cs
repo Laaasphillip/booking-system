@@ -10,5 +10,6 @@ namespace BookingSystem.Desktop.Models
         public string CustomerName { get; set; } = string.Empty;
         public DateTime StartTime { get; set; }
         public DateTime EndTime { get; set; }
+        public string TimeText => $"{StartTime:HH:mm} - {EndTime:HH:mm}";
     }
 }
